@@ -155,3 +155,15 @@ body {
 .home-card .hc-ic img { width: 28px; height: 28px; }
 @media (max-width: 600px) { .legend-grid { grid-template-columns: repeat(2, 1fr); } }
 .home-card.hicons .hc-ic { background: #1C2944; }
+/* perfect (regular) hexagons: width = height x 1.1547 */
+.home-card .hc-ic { width: 60px; height: 52px; }
+.circ { width: 46px; height: 40px; }
+.q { width: 46px; height: 40px; }
+.fn { width: 26px; height: 22.5px; }
+.atk-n { width: 32px; height: 28px; }
+.howto li::before { width: 28px; height: 24px; }
+.smc-badge img { aspect-ratio: 1.1547; height: auto; object-fit: cover; }
+/* cover art: designers' credit line cropped off; fade the bottom into the page */
+.home-hero { background-position: center top; }
+.home-hero::after { background: linear-gradient(180deg, rgba(5,8,15,0) 62%, var(--bg) 98%), linear-gradient(90deg, rgba(5,8,15,0) 45%, var(--bg)), linear-gradient(0deg, rgba(45,226,255,.12), rgba(255,46,136,.08)); }
+@media (max-width: 900px) { .home-hero::after { background: linear-gradient(180deg, rgba(5,8,15,0) 55%, var(--bg)), linear-gradient(0deg, rgba(45,226,255,.12), rgba(255,46,136,.08)); } }
